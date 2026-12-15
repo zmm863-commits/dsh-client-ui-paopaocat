@@ -1,6 +1,6 @@
 {
   "name": "dsh-client-ui-paopaocat",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "🐱 泡泡猫玻璃主题 — 基于 Seaglass 架构的可爱蓝白 glassmorphism 主题，含淡雅/蓝色双风格切换，猫爪印、小鱼、泡泡装饰",
   "type": "module",
   "license": "MIT",
@@ -43,13 +43,12 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-client-locale": "^0.1.2-rc.1 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-store": "^0.1.2-rc.1 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-settings": "^0.1.2-rc.1 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-theme": "^0.1.2-rc.1 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-invariants": "^0.1.2-rc.1 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-settings": "^0.1.2-rc.1 || ^0.2.0-rc.1",
-    "react": "^18.2.0"
+    "@deepseek-ai/dsh-client-locale": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-store": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-settings": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-client-ui-theme": "^0.3.0-rc.2",
+    "@deepseek-ai/dsh-settings": "^0.3.0-rc.2",
+    "react": "^19.3.1"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-client-store": {
@@ -64,20 +63,20 @@
     "@deepseek-ai/dsh-client-ui-theme": {
       "optional": true
     },
-    "@deepseek-ai/dsh-invariants": {
-      "optional": true
-    },
     "@deepseek-ai/dsh-settings": {
       "optional": true
     }
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@types/react": "~18.3.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "@types/react": "~19.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "tsdown": "^0.22.2",
     "typescript": "^5.7.0"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
   },
   "files": [
     "lib/index.js",
@@ -109,7 +108,7 @@
     ],
     "compatibility": {
       "dshVersions": [
-        "0.2.0-rc.2"
+        "0.3.0-rc.2"
       ]
     },
     "capability": {
