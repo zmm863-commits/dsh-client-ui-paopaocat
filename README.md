@@ -2,7 +2,7 @@
 
 泡泡猫玻璃主题 — 基于 [Seaglass](https://github.com/xiyunyunyun/dsh-client-ui-seaglass) 架构的蓝白 glassmorphism 主题，为 DeepSeek Harness Web 界面提供可切换的双风格皮肤。
 
-> **适配版本** — DSH `0.3.0-rc.2`（v0.3.5 起 `engines.dsh = ^0.3.0-rc.2`，`peerDependencies` 对齐 `^0.3.0-rc.2` 并升级到 React 19；已移除仅在旧版存在的 `@deepseek-ai/dsh-invariants`）
+> **适配版本** — DSH `0.4.0-rc.2`（v0.3.5 起 `engines.dsh = ^0.4.0-rc.2`，`peerDependencies` 对齐 `^0.4.0-rc.2` 并升级到 React 19；已移除仅在旧版存在的 `@deepseek-ai/dsh-invariants`）
 >
 > 0.3.3 起 `settingsScope` 改为可选探测：旧版硬声明该服务，在 DSH 0.1.7+ 上会让主题永久 pending 加载不出来。
 >
